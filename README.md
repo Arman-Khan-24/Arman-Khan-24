@@ -12,6 +12,7 @@
   <a href="https://discord.com/users/arman_khan_24"><img src="https://img.shields.io/badge/Discord-d5d5d5?style=for-the-badge&logo=discord&logoColor=0A0209" alt="arman_khan_24"/></a>
   <a href="https://x.com/Arman_Khan_24"><img src="https://img.shields.io/badge/Twitter-d5d5d5?style=for-the-badge&logo=x&logoColor=0A0209"/></a>
   <a href="https://www.instagram.com/_arman_khan_24_/"><img src="https://img.shields.io/badge/Instagram-d5d5d5?style=for-the-badge&logo=instagram&logoColor=0A0209"/></a>
+  <a href="https://www.reddit.com/user/_gb_gamer_/"><img src="https://img.shields.io/badge/Reddit-d5d5d5?style=for-the-badge&logo=reddit&logoColor=0A0209" alt="Reddit — _gb_gamer_"/></a>
 </div>
 <br>
 
@@ -93,6 +94,7 @@
   <a href="https://www.linkedin.com/in/arman-khan-3043072b5/"><img src="https://img.shields.io/badge/linkedin-d5d5d5?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
   <br>
   <a href="https://www.instagram.com/_arman_khan_24_/"><img src="https://img.shields.io/badge/instagram-0A0209?style=for-the-badge&logo=instagram&logoColor=d5d5d5"/></a>
+  <a href="https://www.reddit.com/user/_gb_gamer_/"><img src="https://img.shields.io/badge/Reddit-0A0209?style=for-the-badge&logo=reddit&logoColor=d5d5d5" alt="Reddit — _gb_gamer_"/></a>
   <a href="https://x.com/Arman_Khan_24"><img src="https://img.shields.io/badge/Twitter-0A0209?style=for-the-badge&logo=x&logoColor=d5d5d5"/></a>
   <br>
   <a href="https://discord.com/users/arman_khan_24"><img src="https://img.shields.io/badge/Discord-d5d5d5?style=for-the-badge&logo=discord&logoColor=0A0209" alt="arman_khan_24"/></a>
