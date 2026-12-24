@@ -19,7 +19,7 @@
 <!--- -- About Me ----------------------------------------------------------------------------------------------------------------------------------------- -->
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 
-<p align="center">𝐀𝐫𝐦𝐚𝐧 means <b>Wish</b> or <b>Desire</b> — and I'm channeling that into building things that matter. I'm a full-stack developer and security enthusiast from Nagpur, India, crafting secure systems where cryptography meets real-world impact.</p>
+<p align="center">𝐀𝐫𝐦𝐚𝐧 means <b>Wish</b> or <b>Desire</b> — I turn that drive into working software. I'm a full-stack developer from Nagpur, India, building business applications, client websites, and developer tools, with an interest in application security.</p>
 
 ### <p align="center">My Technical Skills</p>
 
@@ -40,19 +40,17 @@
 
 <i>&nbsp; Build with purpose, ship with precision!</i><br><br>
 
-👋 Hey there! I'm **Arman Khan**, a Software Engineer and security enthusiast based in Nagpur, India.
+👋 I'm **Arman Khan**, a software developer working across **React, TypeScript, Node.js, and Python**. I build user interfaces and the backend workflows behind them, with attention to data consistency, reliability, and practical use.
 
-🚀 &nbsp; Currently a **Software Engineering Intern at Atkind Pvt. Ltd.**, where I build and ship production-ready client websites end-to-end — from requirements through deployment — using React.js and TailwindCSS.
+🚀 &nbsp; As a **Software Engineering Intern at Atkind Pvt. Ltd.**, I delivered **[The Green Zones](https://www.thegreenzones.org/)** and **[Parekh Productions](https://parekh-productions.vercel.app/)**, handling requirements, implementation, deployment, and client handoff. My work includes **Razorpay donation checkout with server-side signature verification** and SEO implementation across **10 website pages**.
 
-🎓 &nbsp; Pursuing my **B.E. in Computer Science & Engineering** at Priyadarshini College of Engineering, Nagpur (2023–2027).
+🎓 &nbsp; Pursuing a **B.E. in Computer Science and Engineering** at Priyadarshini College of Engineering, Nagpur — **expected graduation: June 2027**.
 
-🏆 &nbsp; **Team Lead** at Smart India Hackathon Internal Selection (2024 & 2025) — led a 6-engineer team to design, build, and ship a full web prototype under a 24-hour hard deadline.
+🥇 &nbsp; **1st Place, Momentum-I-Magica AI Technical Poster Competition**, presenting generative AI architectures among **50+ participants**.
 
-🥇 &nbsp; **1st Place** at Momentum-I-Magica AI Technical Poster Competition 2025 — ranked 1st out of 50+ participants for a technical poster on generative AI architectures.
+💡 &nbsp; Built **OrderLedger**, connecting business orders, invoices, and payment allocation with PostgreSQL transactions and duplicate-submission protection. Created **Retromon**, a Python terminal monitor with **10-minute CPU and memory rewind**, bounded history storage, and regression tests.
 
-💡 &nbsp; Fueled by curiosity about cryptography, zero-knowledge systems, and the intersection of security and the web.
-
-🧠 &nbsp; Always exploring how technology can solve practical problems — and building solutions that bridge ideas to impactful outcomes.
+🧠 &nbsp; Collaborated on **ShadowPost**, a Python/FastAPI research platform for encrypted messaging through JPEG images. The project combines authenticated encryption and error correction, with a recorded evaluation spanning **270 delivery trials across six sharing modes**.
 
 </div>
 
